@@ -23,7 +23,7 @@
 
 📚 Research: Authored a 222-page technical book on quantum cryptography following a dedicated internship (PS: it didn't add nothing new. It's just a cohesive guide book into protocol BB84).
 
-🥊 Off-Screen: Training to compete in Mixed Martial Arts
+🥊 Off-Screen: Like to run and walk
 
 - Systems & Hardware: C++/C | Python | Verilog 
 
