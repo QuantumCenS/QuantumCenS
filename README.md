@@ -25,7 +25,7 @@
 
 🥊 Off-Screen: Like to run and walk
 
-- Systems & Hardware: C++/C | Python | Verilog 
+- Systems & Hardware: C++/C | Python | Verilog | Java 
 
 - Web Infrastructure: TypeScript | React | PostgreSQL
 
